@@ -148,7 +148,7 @@ Durante a execução, o display LCD atualiza a mensagem conforme o LED ativo, si
 ## 🎥 Demonstração  
 
 Um vídeo demonstrando o funcionamento do projeto pode ser acessado pelo link abaixo:  
-🎬 [Clique aqui para assistir à demonstração.](https://drive.google.com/file/d/1OaOa-Tyc43GrOEN9zRvaMqTliGCHU9uQ/view?usp=drive_link)  
+🎬 [Clique aqui para assistir à demonstração.](https://drive.google.com/file/d/1W9n6XKw4sJJyTYkMrqkxM5XNALEZBwFr/view?usp=drive_link)  
 
 O vídeo mostra:  
 - O funcionamento das três luzes (vermelho, amarelo e verde).  
