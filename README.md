@@ -48,7 +48,8 @@ Esse projeto reforça a integração entre hardware e software, além de aplicar
 8. Faça o upload do código para o microcontrolador.  
 
 🎬 [Clique aqui para assistir à demonstração.](https://drive.google.com/file/d/1OaOa-Tyc43GrOEN9zRvaMqTliGCHU9uQ/view?usp=drive_link)  
-
+🎬 [Clique aqui para ver imagem de demonstração.](https://drive.google.com/file/d/1UrKE6b2eYiQ5YwaEf_52LkKh7ZprI_it/view?usp=drive_link )  
+🎬 [Clique aqui para ver imagem de demonstração.](https://drive.google.com/file/d/19JTal9zxmRHWwFo2YX3eKZz5y6LoEgDP/view?usp=drive_link)  
 
 ## 💻 Código
 
